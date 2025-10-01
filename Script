@@ -1,0 +1,25 @@
+
+
+print("CHALLENGE 1: GRADE CALCULATOR")
+print("-" * 40)
+print("Create a program that determines letter grades based on a numerical score.")
+print("Grading Scale:")
+print("  A: 90 or above")
+print("  B: 80-89")
+print("  C: 70-79")
+print("  F: below 70")
+print()
+
+grade = float(input("Type your grade here: "))
+
+if grade >= 90.00:
+    print("You got an A")
+    
+elif grade >= 80.00:
+    print("You got an B")
+    
+elif grade >= 70.00:
+    print("you got an C")
+    
+elif grade  <= 70.00:
+    print("You got an F")
